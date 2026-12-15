@@ -1144,3 +1144,53 @@ button {
     transform: translateY(-53%) rotate(1.5deg) scale(1.02);
   }
 }
+
+/* ==========================================================================
+   TEMÁTICA DOOMSDAY — FONDOS DE RAYOS VERDES Y CARRETE
+   ========================================================================== */
+
+/* 1. Fondo general de la página (oscuro para que combine con los rayos) */
+body {
+  background-color: #071710;
+}
+
+/* 2. Fondo del catálogo con rayos verdes */
+#catalogo.main-section {
+  background-color: #091f15;
+  background-image:
+    linear-gradient(rgba(5, 20, 12, 0.55), rgba(5, 20, 12, 0.7)),
+    url('../assets/fondo_rayos.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Efecto parallax al bajar */
+  border-color: #22c55e;
+}
+
+/* Textos del encabezado del catálogo en blanco para que se lean bien */
+#catalogo .section-heading {
+  border-bottom-color: rgba(34, 197, 94, 0.6);
+}
+
+#catalogo .section-heading h2 {
+  color: #ffffff;
+  text-shadow: 3px 3px 0px #000000;
+}
+
+#catalogo .section-heading p,
+#catalogo .results-meta {
+  color: #dcfce7;
+}
+
+#catalogo .btn-link {
+  color: #4ade80;
+}
+
+/* 3. (Opcional) Reemplazar el fondo azul del carrete por la imagen Doomsday */
+.carousel-section {
+  background-color: #091f15;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
+    url('../assets/fondo_doomsday.jpg');
+  background-size: cover;
+  background-position: center;
+}
