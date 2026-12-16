@@ -1195,7 +1195,8 @@ body {
   background-position: center;
 }
 .group-illustration-img {
-  max-height: 450px;
-  object-fit: cover;
-  object-position: center top; /* Puedes usar "center 20%" para bajar un poco el encuadre */
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
 }
