@@ -1159,7 +1159,7 @@ body {
   background-color: #091f15;
   background-image:
     linear-gradient(rgba(5, 20, 12, 0.55), rgba(5, 20, 12, 0.7)),
-    url('../assets/fondo_rayos.jpg');
+    url('../assets/fondo_rayos.jpeg');
   background-size: cover;
   background-position: center;
   background-attachment: fixed; /* Efecto parallax al bajar */
@@ -1190,7 +1190,7 @@ body {
   background-color: #091f15;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
-    url('../assets/fondo_doomsday.jpg');
+    url('../assets/fondo_doomsday.jpeg');
   background-size: cover;
   background-position: center;
 }
