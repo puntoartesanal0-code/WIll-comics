@@ -1194,3 +1194,8 @@ body {
   background-size: cover;
   background-position: center;
 }
+.group-illustration-img {
+  max-height: 450px;
+  object-fit: cover;
+  object-position: center top; /* Puedes usar "center 20%" para bajar un poco el encuadre */
+}
